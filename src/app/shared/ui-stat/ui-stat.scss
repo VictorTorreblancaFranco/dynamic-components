@@ -1,0 +1,38 @@
+/* src/app/shared/ui-stat/ui-stat.component.scss */
+.stat {
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+}
+
+.stat__label {
+    color: #6b7280;
+    font-size: .85rem;
+}
+
+.stat__row {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.stat__value {
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.stat__delta {
+    font-size: .85rem;
+}
+
+.stat__delta.up {
+    color: #065f46;
+}
+
+.stat__delta.down {
+    color: #991b1b;
+}
+
+.stat__delta.flat {
+    color: #6b7280;
+}

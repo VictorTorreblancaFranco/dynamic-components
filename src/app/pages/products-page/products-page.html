@@ -1,0 +1,11 @@
+<!-- src/app/pages/products-page/products-page.component.html -->
+<h2>Products</h2>
+
+<div class="list">
+    <app-ui-card *ngFor="let p of products" [title]="p.name" [subtitle]="'Cat. ' + p.category" icon="🍰">
+        <div class="row">
+            <strong>{{ p.price | currency:'PEN':'symbol':'1.2-2' }}</strong>
+            <app-ui-badge [text]="badgeOf(p).text" [variant]="badgeOf(p).variant" />
+        </div>
+    </app-ui-card>
+</div>

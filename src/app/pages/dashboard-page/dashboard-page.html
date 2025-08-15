@@ -1,0 +1,17 @@
+<!-- src/app/pages/dashboard-page/dashboard-page.component.html -->
+<h2>Dashboard</h2>
+
+<div class="grid">
+    <app-ui-card title="Métricas" icon="📊" subtitle="Últimas 24h">
+        <div class="stats">
+            <app-ui-stat *ngFor="let s of stats" [label]="s.label" [value]="s.value" [deltaType]="$any(s.deltaType)"
+                [deltaText]="s.deltaText" />
+        </div>
+    </app-ui-card>
+
+    <app-ui-card title="Estado del sistema" icon="🧭">
+        <div class="badges">
+            <app-ui-badge *ngFor="let b of statusBadges" [text]="b.text" [variant]="$any(b.variant)" [pill]="true" />
+        </div>
+    </app-ui-card>
+</div>

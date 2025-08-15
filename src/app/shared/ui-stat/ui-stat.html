@@ -1,0 +1,13 @@
+<!-- src/app/shared/ui-stat/ui-stat.component.html -->
+<div class="stat">
+    <div class="stat__label">{{ label }}</div>
+    <div class="stat__row">
+        <div class="stat__value">{{ value }}</div>
+        <div class="stat__delta" Class="deltaType" If="deltaText">
+            <span If="deltaType==='up'">▲</span>
+            <span If="deltaType==='down'">▼</span>
+            <span If="deltaType==='flat'">■</span>
+            {{ deltaText }}
+        </div>
+    </div>
+</div>

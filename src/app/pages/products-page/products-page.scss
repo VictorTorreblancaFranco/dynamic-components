@@ -1,0 +1,16 @@
+/* src/app/pages/products-page/products-page.component.scss */
+h2 {
+    margin: .25rem 0 1rem;
+}
+
+.list {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
