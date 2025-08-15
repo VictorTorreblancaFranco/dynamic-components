@@ -1,4 +1,3 @@
-// src/app/shared/ui-stat/ui-stat.component.ts
 import { Component, Input } from '@angular/core';
 
 type DeltaType = 'up' | 'down' | 'flat';

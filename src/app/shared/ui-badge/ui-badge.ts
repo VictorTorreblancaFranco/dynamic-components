@@ -1,4 +1,3 @@
-// src/app/shared/ui-badge/ui-badge.component.ts
 import { Component, Input } from '@angular/core';
 
 type Variant = 'info' | 'success' | 'warning' | 'danger' | 'neutral';

@@ -1,4 +1,3 @@
-// src/app/pages/products-page/products-page.component.ts
 import { Component } from '@angular/core';
 import { NgFor, CurrencyPipe } from '@angular/common';
 import { UiCardComponent } from '../../shared/ui-card/ui-card';

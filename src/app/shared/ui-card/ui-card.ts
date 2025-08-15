@@ -1,4 +1,3 @@
-// src/app/shared/ui-card/ui-card.component.ts
 import { Component, Input } from '@angular/core';
 
 @Component({

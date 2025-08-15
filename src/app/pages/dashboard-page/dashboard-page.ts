@@ -1,4 +1,3 @@
-// src/app/pages/dashboard-page/dashboard-page.component.ts
 import { Component } from '@angular/core';
 import { UiCardComponent } from '../../shared/ui-card/ui-card';
 import { UiStatComponent } from '../../shared/ui-stat/ui-stat';
